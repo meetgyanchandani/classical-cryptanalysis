@@ -13,34 +13,22 @@ from analysis import (
 from ciphers import caesar, vigenere
 
 SAMPLE_CAESAR = (
-    "XPPE XP LE ESP WTMCLCJ LQEPC ESP WLM ZY QCTOLJ. MCTYR JZFC WLAEZA, "
-    "L NSLCRPC LYO ESP ACTYEZFE ZQ ACZMWPX QTGP. OZ YZE EPWW LYJZYP ESP "
-    "ALDDHZCO QZC ESP DSLCPO QZWOPC; TE TD HCTEEPY ZY ESP MLNV ZQ ESP "
-    "LEEPYOLYNP DSPPE, FYOPC ESP NZQQPP  ELTY. TQ ESP WTMCLCJ TD NWZDPO, "
-    "HLTE QZC XP YPLC ESP ZWO MLYJLY ECPP."
+    "QNH! R CDANM VH LBN 101 JBBRLWVNWCH RWCX VH ORABC MNPUXHNM FNK JYY. "
+    "ONNU OANN CX YJBCN HXDA XFW LRYQNACNGC JWM KANJT RC DBRWP LQR-BZDJANM "
+    "JWJUBRBR XA RWMNG XO LXRWLRMNWLN."
 )
 
 SAMPLE_VIGENERE = (
-    "XVR GUFRW JEAGIEALS GUS PAWHRE MBM OAIR XHKA BEBYRF DAF XBBOU AF YS "
-    "PZPFSES VFKEPUWSXYAOYS, GZL IAQSPAWHREOODL CVCVRJ. PT JNG QWZCEVPRV "
-    "IY TVCISU BNGHVKAA ORZYSZO VA 1553, PHL OIFGCEQ NAIR HUW JRRQWG LV "
-    "BYNWFW KE IVURFLRR. VHF KARRAUGZ ZERZSQ GIVVBIF. LOE FNAR DLTGRF BX "
-    "AHR ZSFKHGR VG UAKDRA PL VPFSRFRFA SUVTGK HT QVTSWYEAG DBKPTVBBF, KV "
-    "TUR GVEWLR YSGLLR PBIALPNT GVNL KESROGK H CNRGNJ JICUSE SWPRNFF LV "
-    "BR HGRDLSF. GVR OLAXASFK PS GUS XWF IGFSYX. IEPNIFW AHR XSLOVRQ "
-    "ESCWHTF, RJRJF LRGHRJ AHNG GVLZ UAQSE LOE FNAR CLY YRHGWY IF "
-    "FVVXAEQ OM GZL SNZS NEVUAG, OAV LAPU CS LOOFR QBDBMAF WF FVTUVBT "
-    "EVRR GVNF H CNRGNJ JICUSE AU DVFUHAZE. PUOEDLS ONPOSNE FNK GZPS "
-    "NECHFK 1854 BHG BRNLR CHPYAZHRQ WG, SUD SEWRVYIPU YNKPSXV DHTSIFUSQ "
-    "S NEARFND HTGNQX AU 1863. YBHF CJVGENA USZ JHFH EWWENGSQ LOEVE KBJR "
-    "IA N TESJTVBB BX H SRPCAV. AHR YSFKVN UNG BMALVISQ LOE PVDUWY: A "
-    "FRQEWA TUNH EWWENGG YWHKF VBSGYMNGWBF, HNQ N QYWCEE VRRS PS ABH N "
-    "HYOBS CS KLCHEWGQ. TOQRFA UPPURFF SYE GEIFLLD BAZL SMTRE MRSYS BS "
-    "DHTSIP NHGSJK OL DRGWLR GFLAUG IRFL ZHRQ GC OJLAX GVRE. ZIAPS LGB "
-    "AER FRSKIAT HUAZ SRAHRFJE, URFR AZ OAR ZNKA QHRGGAVN SBF LGBR "
-    "SVBQAUGF: JVNL LXNPHYQ DOHYR LGB HNIS GG JHNAUR SIOHG HUW REL GC "
-    "ZSRE GUWF UPPURF VEWOFFWODL TB OFRSR, AAQ KUQ PS GUOG KV HNER GG KO "
-    "VA DESJTVPS?"
+    "Ttir xeujqcs aggrfec if g CEE 101 zafogzmdvg gt UIHB Qklti, vprxe U ilxykmqnsmq "
+    "Iaqszz ntd Hifmakrq chxukre akwam wutg aggtussqpgl mtsipqs un Oggnoz. Imagkap oe "
+    "trgvunf qg hudidl vt a Vuoggkr zosmouow, I qmsgcfoqmq zhq lnovi iztn kykaz mnlhree "
+    "aml jxabpdl vz iz a Rbekaylhb jkb mpo ab gnkomm pgn ferb vz luvd. Bb hrqaj i "
+    "Pgeeaq kvvhqr vqgnogt z sre, tte swbr sooqmf glx tvmazy-eiw auoffs zononet "
+    "rbntdmrc Mamlusg trztqr ezrwuqnbqry ueimo n ihu-spcnxep ssigosfib. Nbx Vugdvrxe, "
+    "ut rxyote tgm popteqbrdt unsw pulgmma ntd oolxhzee tgm Vtdqx nn Puizchlrtcq tn "
+    "mfziyasm gne deomnzizg jml rezgsp, garzimo bte taql culkakxugbqthk popteq qazo "
+    "eeumegl eilxyk Cmerie yhufsa. Skex fqmr zo barbr eogr nea zejt nz ean fhd "
+    "avsuxasqbt tmb sw fke tov ipiudabg fiaxer evzh xemogn."
 )
 
 st.set_page_config(page_title="Classical Cryptanalysis Tool", layout="wide")
